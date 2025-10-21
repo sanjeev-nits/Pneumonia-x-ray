@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: PhneumoniaClassifier
+Version: 0.0.1
+Summary: A package for Phneumonia Classifier
+Author: Sanjeev Kumar
+Author-email: sanjeev814155@gmail.com
+Requires-Dist: pandas
+Requires-Dist: opendatasets
+Requires-Dist: numpy
+Requires-Dist: torch
+Requires-Dist: torchvision
+Dynamic: author
+Dynamic: author-email
+Dynamic: requires-dist
+Dynamic: summary

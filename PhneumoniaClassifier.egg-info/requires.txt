@@ -1,0 +1,5 @@
+pandas
+opendatasets
+numpy
+torch
+torchvision
