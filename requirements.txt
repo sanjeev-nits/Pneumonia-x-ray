@@ -3,6 +3,8 @@ opendatasets
 numpy
 torch
 torchvision
+kagglehub
+pyyaml
+dotenv
 
-
--e .
+# -e .

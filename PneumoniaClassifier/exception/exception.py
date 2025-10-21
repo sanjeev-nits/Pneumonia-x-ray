@@ -1,6 +1,6 @@
 import sys
-from PhneumoniaClassifier.logging import logger
-class NetworkSecurityError(Exception):
+from PneumoniaClassifier.logging import logger
+class CustomException(Exception):
     """Base class for all network security related exceptions."""
     def __init__(self,error_massage,error_detail:sys):
         super().__init__(error_massage)
