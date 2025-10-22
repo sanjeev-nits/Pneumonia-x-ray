@@ -1,0 +1,5 @@
+LR: 1e-3
+BATCH_SIZE: 4
+EPOCHS: 5
+CLASSES: 2
+weights: 'DEFAULT'
